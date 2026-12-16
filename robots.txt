@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anaswarkshineofficial.github.io/Anaswar-K-Shine-portfolio/sitemap.xml
